@@ -2,3 +2,4 @@ hamburger
 sajtburger 
 csirkeszendvics 
 karácsonyi nuggets
+mézecskalácsos tea
